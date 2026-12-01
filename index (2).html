@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Technical — IT Support, Microsoft 365 &amp; AI Setup for Small Businesses | NYC</title>
+<meta name="description" content="ML Technical sets up and supports IT for small businesses and homes in the NYC metro area and remotely: Microsoft 365, networks, Wi-Fi, phone systems, AI tools, servers, cloud and security. Free 30-minute consultation.">
+<link rel="canonical" href="https://mltechnical.dev/">
+<meta name="theme-color" content="#0F3D3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ML Technical — IT, Microsoft 365 &amp; AI setup for small businesses">
+<meta property="og:description" content="Senior-level IT for small offices and homes. NYC metro on-site, remote anywhere. Free 30-minute consultation.">
+<meta property="og:url" content="https://mltechnical.dev/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F3D3E'/%3E%3Cpath d='M24 26l22 24-22 24' fill='none' stroke='%232EC4B6' stroke-width='13' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='52' y='66' width='28' height='11' rx='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "ML Technical",
+  "url": "https://mltechnical.dev/",
+  "email": "hello@mltechnical.dev",
+  "description": "IT setup and support for small businesses and homes: Microsoft 365, networks, phone systems, AI tools, servers, cloud and security.",
+  "areaServed": [
+    {"@type": "City", "name": "New York"},
+    {"@type": "AdministrativeArea", "name": "New York metropolitan area"}
+  ],
+  "address": {"@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"},
+  "knowsAbout": ["Microsoft 365", "Microsoft Entra ID", "Intune", "Network setup", "Wi-Fi", "Firewalls", "VoIP phone systems", "FreePBX", "AI adoption for small business", "AWS", "SSL/TLS", "WordPress", "Smart home"]
+}
+</script>
+<style>
+:root{
+  --teal:#0F3D3E; --teal-2:#0B2E2F; --teal-3:#164B4C;
+  --mint:#2EC4B6; --mint-ink:#0A7A70;
+  --ground:#F6F8F7; --white:#FFFFFF; --ink:#0B1F20; --muted:#3E5556; --line:#DCE5E4;
+  --mono:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans:'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --r:16px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--ground);line-height:1.55;font-size:17px}
+a{color:var(--mint-ink)} a:hover{color:var(--teal)}
+img,svg{display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:0;background:var(--mint);color:var(--ink);padding:8px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
+
+/* header */
+header.site{background:var(--teal);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--teal-3)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand:hover{color:#fff}
+.word{font-size:19px;white-space:nowrap}
+.word b{font-weight:700} .word span{font-weight:500;letter-spacing:.18em}
+nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:#D7E6E5;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;display:inline-block}
+nav a:hover{color:#fff;background:var(--teal-3)}
+nav a.cta{background:var(--mint);color:var(--ink);font-weight:700}
+nav a.cta:hover{background:#5FD6CB;color:var(--ink)}
+
+/* hero */
+.hero{background:var(--teal);color:#fff;padding:72px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{font-family:var(--mono);color:var(--mint);font-size:14px;letter-spacing:.04em;margin:0 0 16px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px}
+.lede{font-size:19px;color:#CFE1E0;max-width:34em;margin:0 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.btn-primary{background:var(--mint);color:var(--ink)} .btn-primary:hover{background:#5FD6CB;color:var(--ink)}
+.btn-ghost{border:1.5px solid #6E9A99;color:#fff} .btn-ghost:hover{border-color:#fff;color:#fff}
+.term{background:var(--teal-2);border:1px solid var(--teal-3);border-radius:var(--r);font-family:var(--mono);font-size:14px;color:#CFE1E0;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.term-bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--teal-3)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#2B5B5C}
+.term pre{margin:0;padding:20px 20px 24px;white-space:pre-wrap;line-height:1.7;font-family:inherit}
+.p{color:var(--mint)} .ok{color:#7FE0C6} .dim{color:#86A7A6}
+.cursor{display:inline-block;width:9px;height:17px;background:var(--mint);vertical-align:-3px;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:40em;margin-bottom:40px}
+.sec-head .eyebrow{color:var(--mint-ink)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.015em;margin:0 0 12px}
+.sec-head p{color:var(--muted);margin:0;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card-top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
+h3{font-size:21px;margin:0;line-height:1.25}
+.card p{color:var(--muted);margin:0 0 14px}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.card li{display:flex;gap:10px;font-size:15.5px}
+.card li::before{content:">";font-family:var(--mono);font-weight:700;color:var(--mint-ink);flex:none}
+.who{font-family:var(--mono);font-size:13px;color:var(--mint-ink);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.why h3{font-size:19px;margin-bottom:8px}
+.why p{color:var(--muted);margin:0}
+.why .n{font-family:var(--mono);color:var(--mint-ink);font-weight:700;font-size:14px;margin-bottom:10px}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-weight:700;color:var(--mint-ink);display:block;margin-bottom:10px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{color:var(--muted);margin:0;font-size:15.5px}
+
+.area{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.area .card h3{margin-bottom:8px}
+
+.contact{background:var(--teal);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#CFE1E0;max-width:36em;margin:0 auto 28px;font-size:18px}
+.mail{font-family:var(--mono);font-size:clamp(18px,3vw,26px);color:#fff;display:inline-block;margin:6px 0 24px;text-decoration:none;border-bottom:2px solid var(--mint);padding-bottom:4px;word-break:break-all}
+.mail:hover{color:var(--mint)}
+.small{font-size:15px;color:#9DBDBC}
+
+footer{background:var(--teal-2);color:#9DBDBC;font-size:14px;padding:28px 0}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:#CFE1E0}
+
+@media (max-width:900px){
+  .hero-grid,.area{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  section{padding:64px 0}
+  .hero{padding:48px 0 64px}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  nav ul li:not(:last-child){display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="ML Technical home">
+      <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#F6F8F7"/><path d="M18 32l16 18-16 18" fill="none" stroke="#0F3D3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="62" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#0F3D3E">ml</text><rect x="43" y="70" width="40" height="7" rx="2" fill="#2EC4B6"/></svg>
+      <span class="word"><b>ML</b> <span>TECHNICAL</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why us</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a class="cta" href="#contact">Free consultation</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">&gt; IT · networks · AI setup — NYC &amp; remote</p>
+      <h1>Your tech, set up right and kept running.</h1>
+      <p class="lede">Hands-on IT for small businesses and homes: Microsoft 365, networks and Wi-Fi, phone systems, AI tools, servers and cloud. Senior-level work from one person who answers the phone.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#contact">Book a free 30-minute consult</a>
+        <a class="btn btn-ghost" href="#services">See services</a>
+      </div>
+    </div>
+    <div class="term" role="img" aria-label="Terminal showing a sample onboarding checklist completing successfully">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre aria-hidden="true"><span class="p">&gt;</span> mlt onboard --office small-biz
+<span class="dim">  scanning network ......</span> <span class="ok">done</span>
+<span class="dim">  microsoft 365 + MFA ...</span> <span class="ok">secured</span>
+<span class="dim">  laptops → intune ......</span> <span class="ok">enrolled</span>
+<span class="dim">  wi-fi + firewall ......</span> <span class="ok">hardened</span>
+<span class="dim">  backups ...............</span> <span class="ok">verified</span>
+<span class="dim">  ai tools + policy .....</span> <span class="ok">ready</span>
+
+<span class="ok">✓ all systems go.</span> back to work.
+<span class="p">&gt;</span> <span class="cursor"></span></pre>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">&gt; services</p>
+      <h2>What I can do for you</h2>
+      <p>One-time projects or ongoing support. Same person every time.</p>
+    </div>
+    <div class="cards">
+
+      <article class="card">
+        <div class="card-top">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3>Small-office IT</h3>
+        </div>
+        <p>Everything a 5–50 person office runs on, set up properly and secured.</p>
+        <ul>
+          <li>Microsoft 365, Entra ID and Exchange email: setup, migration, MFA</li>
+          <li>Laptop and phone management with Intune; new-hire setup</li>
+          <li>Office networks, Wi-Fi, firewalls and secure remote access</li>
+          <li>Business phone systems (VoIP / FreePBX)</li>
+          <li>Backups, printers, file shares and NAS</li>
+        </ul>
+        <p class="who">for: offices, practices, nonprofits, schools</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <h3>AI setup for small businesses</h3>
+        </div>
+        <p>Get real value from AI tools without leaking company data.</p>
+        <ul>
+          <li>Choosing the right tools: Copilot, ChatGPT, Claude and others</li>
+          <li>Secure rollout: accounts, permissions, data-safety policy</li>
+          <li>Automating repetitive work: email, documents, intake, reports</li>
+          <li>Hands-on training for your team</li>
+        </ul>
+        <p class="who">for: owners who want results, not hype</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Server, cloud &amp; security</h3>
+        </div>
+        <p>The problems other consultants avoid: broken, locked-out or outdated systems.</p>
+        <ul>
+          <li>Server recovery: lost SSH keys, unreachable instances, end-of-life OS</li>
+          <li>SSL/TLS certificates, HTTPS and automatic renewals</li>
+          <li>AWS management: EC2, IAM, CloudFront, Route 53</li>
+          <li>WordPress and website support, hardening and backups</li>
+          <li>Automation, monitoring and maintenance</li>
+        </ul>
+        <p class="who">for: site owners, startups, small dev teams</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+          <h3>Home &amp; family tech</h3>
+        </div>
+        <p>Reliable, safe tech at home, set up once and done right.</p>
+        <ul>
+          <li>Whole-home Wi-Fi and network setup</li>
+          <li>Smart home: lights, thermostats, doorbells, cameras</li>
+          <li>Computers, phones and printers: setup and cleanup</li>
+          <li>Content filtering and safe devices for kids</li>
+          <li>Backups for family photos and documents</li>
+        </ul>
+        <p class="who">for: households and home offices</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">&gt; why ml technical</p>
+      <h2>Senior expertise. No overhead.</h2>
+    </div>
+    <div class="why">
+      <div>
+        <p class="n">01</p>
+        <h3>No ticket queues</h3>
+        <p>You talk directly to the person doing the work. No account managers, no hand-offs.</p>
+      </div>
+      <div>
+        <p class="n">02</p>
+        <h3>Over a decade in business IT</h3>
+        <p>Years running Microsoft 365, identity, networks, phones and servers for a multi-site company.</p>
+      </div>
+      <div>
+        <p class="n">03</p>
+        <h3>Plain answers</h3>
+        <p>Clear explanations, honest recommendations, and documentation you keep.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">&gt; how it works</p>
+      <h2>Simple from first call to done</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Free consult</h3><p>30 minutes to understand what you need. No obligation.</p></li>
+      <li><h3>Clear plan</h3><p>A written scope and quote before any work starts.</p></li>
+      <li><h3>Hands-on work</h3><p>On-site or remote, scheduled around your business.</p></li>
+      <li><h3>Handoff &amp; support</h3><p>Documentation, training, and ongoing support if you want it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="area" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">&gt; service area</p>
+      <h2>NYC metro on-site. Remote anywhere.</h2>
+    </div>
+    <div class="area">
+      <div class="card">
+        <h3>On-site</h3>
+        <p>New York City and the surrounding metro area, for installs, networks, phones and anything hands-on.</p>
+      </div>
+      <div class="card">
+        <h3>Remote</h3>
+        <p>Microsoft 365, cloud, servers, AI setup and most support, for clients anywhere in the US.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow">&gt; contact</p>
+    <h2>Let's talk about your setup</h2>
+    <p>Tell me what's going on, or what you want to build. I'll reply within one business day to set up a free 30-minute consultation.</p>
+    <a class="mail" href="mailto:hello@mltechnical.dev?subject=Free%20consultation">hello@mltechnical.dev</a>
+    <p class="small">NYC metro on-site · remote anywhere</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b style="color:#fff">ML</b> <span style="letter-spacing:.16em">TECHNICAL</span> · IT, networks &amp; AI setup · New York, NY</span>
+    <span>© <span id="y">2026</span> ML Technical · <a href="mailto:hello@mltechnical.dev">hello@mltechnical.dev</a></span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
